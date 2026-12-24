@@ -13,4 +13,3 @@ src-git rtl9617c_toys https://github.com/crysister/rtl9617c-toys.git;main
 src-git helloworld https://github.com/fw876/helloworld.git;master
 src-git nas https://github.com/linkease/nas-packages.git;master
 src-git nas_luci https://github.com/linkease/nas-packages-luci.git;main
-src-git xupnpd_luci https://github.com/Kuron88/luci-app-xupnpd.git;master
