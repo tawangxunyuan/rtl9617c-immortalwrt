@@ -379,7 +379,10 @@ if [ "$ADD_LUCKY" = "true" ]; then
     exit 1
   fi
 fi
-
+# XUPNP IPTV LuCI（单包仓库，直接放进 package）
+if [ ! -d package/custom/luci-app-xupnpd ]; then
+  git clone --depth 1 -b main https://github.com/Kuron88/luci-app-xupnpd.git package/custom/luci-app-xupnpd || exit 1
+fi
 # ---------------------------------------------------------
 # 校验：默认开启的插件必须拉到，否则 defconfig 会静默剔除
 # ---------------------------------------------------------
